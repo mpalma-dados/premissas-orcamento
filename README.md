@@ -7,9 +7,9 @@
 ![Testes](https://github.com/mpalma-dados/premissas-orcamento/actions/workflows/testes.yml/badge.svg)
 ![Dados](https://github.com/mpalma-dados/premissas-orcamento/actions/workflows/atualizar-dados.yml/badge.svg)
 
-🔗 **App online:** `https://SEU-APP.streamlit.app` *(troque pelo seu link depois do deploy)*
+🔗 **App online:** `https://premissas-orcamento.streamlit.app/` *(troque pelo seu link depois do deploy)*
 
-<!-- Depois de publicar, coloque aqui um GIF do app: docs/demo.gif -->
+![Demonstração do app](docs/demo.gif)
 
 ---
 
@@ -93,7 +93,7 @@ discussão de premissas, não uma previsão.
 ## Como rodar
 
 ```bash
-git clone https://github.com/SEU_USUARIO/premissas-orcamento.git
+git clone https://github.com/mpalma-dados/premissas-orcamento.git
 cd premissas-orcamento
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
