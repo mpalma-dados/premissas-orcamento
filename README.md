@@ -73,7 +73,11 @@ janela histórica, cobertura da faixa (50% a 90%) e correção do viés.
 | Câmbio | Mediana de fim de ano | Série 1, PTAX venda no último dia útil |
 | PIB | Mediana anual | Série 7326, variação real no ano |
 
-- Focus: API Olinda/OData do Banco Central (`ExpectativasMercadoAnuais`), mediana dos últimos 30 dias.
+- Focus: API Olinda/OData do Banco Central, recurso `ExpectativasMercadoAnuais`, com **`baseCalculo = 0`**:
+  a mediana considera as projeções enviadas pelas instituições nos últimos 30 dias. A base 1, que usa
+  só uma janela curta de dias recentes, é descartada. Para câmbio e Selic, fica só a variante
+  "Fim do ano" (`IndicadorDetalhe`); registros antigos sem `baseCalculo` são tratados como base 0.
+  O filtro está em `tratar_focus()`, no arquivo `src/coleta.py`.
 - SGS: API BCData/SGS (consultas quebradas em janelas de até 10 anos, limite da API).
 
 ## Metodologia em 5 passos

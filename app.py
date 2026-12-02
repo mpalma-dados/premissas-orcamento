@@ -284,7 +284,9 @@ with aba_metodo:
 
 1. **Premissa histórica.** Para cada ano *Y*, pega a mediana do último Boletim Focus publicado
    até o fim do mês de corte (padrão: novembro de *Y-1*, quando a maioria das empresas fecha o
-   orçamento).
+   orçamento). Fonte: recurso `ExpectativasMercadoAnuais` da API Olinda, com `baseCalculo = 0`,
+   isto é, a mediana das projeções enviadas nos últimos 30 dias. Para câmbio e Selic, usa a
+   variante "fim do ano". Registros antigos sem `baseCalculo` são tratados como base 0.
 2. **Realizado.** Valor efetivo do ano *Y* no SGS do Banco Central:
    - IPCA: variação acumulada de janeiro a dezembro (série 433);
    - Selic: meta definida pelo Copom no último dia do ano (série 432);
