@@ -7,7 +7,7 @@
 ![Testes](https://github.com/mpalma-dados/premissas-orcamento/actions/workflows/testes.yml/badge.svg)
 ![Dados](https://github.com/mpalma-dados/premissas-orcamento/actions/workflows/atualizar-dados.yml/badge.svg)
 
-🔗 **App online:** `https://premissas-orcamento.streamlit.app/` *(troque pelo seu link depois do deploy)*
+🔗 **App online:** `https://premissas-orcamento.streamlit.app/`
 
 ![Demonstração do app](docs/demo.gif)
 
